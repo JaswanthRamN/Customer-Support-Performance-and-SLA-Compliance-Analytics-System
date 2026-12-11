@@ -1,5 +1,7 @@
 # Customer Support Performance and SLA Compliance Analytics System
 
+[![Tests](https://github.com/JaswanthRamN/Customer-Support-Performance-and-SLA-Compliance-Analytics-System/actions/workflows/ci.yml/badge.svg)](https://github.com/JaswanthRamN/Customer-Support-Performance-and-SLA-Compliance-Analytics-System/actions/workflows/ci.yml)
+
 A reproducible, synthetic-data portfolio project showing how a Business Analyst can translate customer-support questions into governed data, SQL metrics, APIs, orchestration, and Power BI-ready reporting assets.
 
 > **Portfolio scope:** All records are fictional and contain no real personal information. The repository includes Power Query, DAX, SQL reconciliation, and dashboard build guides—not a `.pbix` file or a published dashboard.
